@@ -124,22 +124,23 @@ teaching:
       institution: "The Ohio State University"
       term: "Summer 2024"
       type: "Online Undergraduate Core Course"
-      students: "39"
+      students: "39 students"
       evaluation: "4.44/5.0"
-  lab_instructor:
-    - course: "Introduction to Sustainability"
+      description: "An economic perspective on environmental protection and natural resource management: air and water pollution, environmental valuation, regulation and market-based policies, and the management of renewable and nonrenewable resources such as fisheries and forests."
+    - course: "Lab Sessions of Introduction to Sustainability"
       code: "ENR/AEDECON 2501"
       institution: "The Ohio State University"
       term: "Fall 2024"
       type: "Undergraduate General Education Course"
-      students: "178 total, 15-28 per lab"
+      students: "178 students total, 15-28 per lab"
       evaluation: "4.38/5.0"
-    - course: "Applied Econometrics II"
+      description: "Introduces principles from several disciplines related to social, economic, and environmental sustainability. Students evaluate key concepts and examine the trade-offs in sustainability action through case studies representing diverse perspectives."
+    - course: "Lab Sessions of Applied Econometrics II"
       code: "AEDECON 7140"
       institution: "The Ohio State University"
       term: "Spring 2022"
       type: "Ph.D. Core Course"
-      students: "7"
+      students: "7 students"
   teaching_assistant:
     - course: "Environmental & Natural Resource Economics"
       code: "AEDECON 4310"
@@ -247,7 +248,7 @@ outreach:
 professional_service:
   - "Referee for *Carbon Balance and Management* and *Catena*"
   - "Abstract reviewer for *Association of Environmental and Resource Economists* Summer Conference"
-  - "Proposal reviewer for CFAES Internal Grants Program"
+  - "Proposal reviewer for the College of Food, Agricultural, and Environmental Sciences Internal Grants Program, The Ohio State University"
 
 honors:
   - title: "Postdoc Travel Award"

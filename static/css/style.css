@@ -214,22 +214,6 @@ img { max-width: 100%; height: auto; display: block; }
 .bio-text { font-size: 1rem; line-height: 1.7; }
 .bio-text p { margin-bottom: 0.75rem; }
 
-.research-areas { list-style: none; padding: 0; columns: 2; column-gap: 2.5rem; }
-.research-areas li {
-  padding: 0.35rem 0 0.35rem 1.25rem;
-  position: relative;
-  font-size: 1rem;
-  break-inside: avoid;
-}
-.research-areas li::before {
-  content: '';
-  position: absolute;
-  left: 0; top: 0.85rem;
-  width: 7px; height: 7px;
-  background: var(--color-accent);
-  border-radius: 50%;
-}
-
 /* ===== Education ===== */
 .education-item { padding: 0.5rem 0; border-bottom: 1px solid var(--color-border); }
 .education-item:last-child { border-bottom: none; }
@@ -510,7 +494,6 @@ img { max-width: 100%; height: auto; display: block; }
   }
 
   .education-header { flex-direction: column; gap: 0; }
-  .research-areas { columns: 1; }
   .paper-card-inner { flex-direction: column; }
   /* cross axis is horizontal when stacked -- centering would shrink-wrap the text */
   .paper-body { align-self: stretch; }

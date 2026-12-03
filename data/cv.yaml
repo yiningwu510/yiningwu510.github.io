@@ -100,7 +100,7 @@ work_in_progress:
   - title: "Do Cow-Calf Producers Avoid Uncertain Conservation Payments? Measuring Risk Preferences for Ecosystem Service Contracts"
   - title: "Optimal Conservation Portfolio Design under Uncertainty: Risk Sharing between Contract Providers and Cow-Calf Producers"
   - title: "Siting and Powering Data Centers in Virginia and Tennessee"
-  - title: "Economic Costs and Benefits of Grazing Strategies"
+  - title: "Adaptive, Prescriptive or Continuous Grazing? A Comparison with the Soil-Forage-Animal Management and Economics (SoFAME) Model"
   - title: "Measuring Risk Aversion: Evidence from Choice Experiments and Holt-Laury Tasks"
 
 book_chapters:
@@ -118,7 +118,7 @@ grants:
     sponsor: "Office of Research, Innovation, and Economic Development, University of Tennessee"
     amount: "$60,000"
     period: "FY 2027"
-    pis: "Fitzgerald, T., Holladay, S., Leard, B., and Manning, D."
+    pis: "Fitzgerald, T., Holladay, J. S., Leard, B., and Manning, D."
     role: "Key Personnel"
 
 teaching:

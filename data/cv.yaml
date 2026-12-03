@@ -60,6 +60,7 @@ publications:
     year: 2026
     volume: "249, 109123"
     doi: "https://doi.org/10.1016/j.ecolecon.2026.109123"
+    quartile: "Q1"
     image: "/img/papers/lakeerie.png"
   - authors: "Stanley, P. L., et al."
     title: "Merging Rigor and Relevance in Grazingland Research: A Comprehensive Social-Ecological Monitoring Approach"
@@ -67,6 +68,7 @@ publications:
     year: 2026
     volume: "21(1), 67"
     doi: "https://doi.org/10.1186/s13021-026-00431-7"
+    quartile: "Q1"
     image: "/img/papers/grazingland-3m.jpg"
   - authors: "Wu, Y., Davis, E. C., & Sohngen, B. L."
     title: "Crop Rotation and the Impact on Soil Carbon in the US Corn Belt"
@@ -74,6 +76,7 @@ publications:
     year: 2025
     volume: "20(1), 6"
     doi: "https://doi.org/10.1186/s13021-025-00293-5"
+    quartile: "Q1"
     image: "/img/papers/raca.png"
 
 working_papers:

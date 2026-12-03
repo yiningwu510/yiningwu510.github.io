@@ -281,8 +281,7 @@ honors:
     year: "2018"
 
 skills:
-  technical: "Python, PyTorch, Hugging Face, scikit-learn, machine learning, deep learning, remote sensing, R, Stata, Matlab, HPC, ArcGIS, QGIS, LaTeX"
-  languages: "English (fluent), Chinese (native)"
+  technical: "Python, PyTorch, Hugging Face, scikit-learn, machine learning, deep learning, remote sensing, R, Stata, Matlab, HPC, ArcGIS, QGIS"
 
 news:
   - date: "2026-11-13"

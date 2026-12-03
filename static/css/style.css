@@ -356,7 +356,6 @@ img { max-width: 100%; height: auto; display: block; }
 .course-code { font-family: var(--font-body); font-weight: 400; color: var(--color-muted); }
 .term { color: var(--color-secondary); font-size: 0.9rem; font-weight: 500; flex-shrink: 0; }
 .teaching-details { font-size: 0.9rem; color: var(--color-secondary); margin-bottom: 0.15rem; }
-.teaching-desc { font-size: 0.9rem; color: var(--color-text); margin: 0.35rem 0; }
 .teaching-eval { font-size: 0.9rem; color: var(--color-text); }
 .teaching-eval strong { color: var(--color-accent); font-weight: 700; }
 

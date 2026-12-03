@@ -14,7 +14,6 @@
       <span class="term">{{ .term }}</span>
     </div>
     <p class="teaching-details">{{ .institution }} &middot; {{ .type }} ({{ .students }})</p>
-    {{ with .description }}<p class="teaching-desc">{{ . }}</p>{{ end }}
     {{ with .evaluation }}<p class="teaching-eval">Overall Student Evaluation: <strong>{{ . }}</strong></p>{{ end }}
   </div>
   {{ end }}

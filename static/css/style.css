@@ -280,6 +280,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .paper-meta { font-size: 0.9rem; color: var(--color-secondary); margin-bottom: 0.6rem; line-height: 1.5; }
+.paper-rank { white-space: nowrap; }
 
 .paper-note {
   display: inline-block;
